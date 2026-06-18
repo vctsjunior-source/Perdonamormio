@@ -1,0 +1,3 @@
+function mostrarMensaje() {
+    document.querySelector('.mensaje').textContent = 'Se que digo cosas que se malinterpretan aveces y te hacen pensar mas cosas,pero no es con esa intencion aveces me equivo o no expreso bien lo que quiero decirte o preguntarte,te jurro que no ago nada malo nada que tu no sepas no hablo con nadie que no seas tu amigos y familia,sabes que siempre te sere fiel porque erees la mujer de mi sueños eres todo lo que amo,Perdoname amor sabes que te amo mucho y no me gusta que estemos peleados por eso ise esta pagina chafita pa pedirte perdon Te amo mucho 💕❤️💝';
+}

@@ -1,0 +1,23 @@
+.curpo{
+text-align:center;
+background-color: pink;
+
+
+}
+
+.titulo{
+    color: red;
+   
+}
+
+.mensaje{
+font-size: 20px;
+
+
+}
+
+.mostrar-mensaje{
+    padding: 10px;
+    background-color: red;
+    color: white;
+}

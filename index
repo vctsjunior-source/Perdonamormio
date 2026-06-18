@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>No estemos peleados amor</title>
+   <link rel="stylesheet" href="css">
+ <script src="javass"></script>
+</head>
+<body class="cuerpo">
+    
+    <h1 class="titulo">Para para ti❤️ </h1>
+
+    <p class="mensaje">Tengo algo que decirte </p>
+
+    <button class="mostrar-mensaje" onclick="mostrarMensaje()">Toca Aqui</button>
+
+
+    
+
+
+</body>
+</html>
